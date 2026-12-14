@@ -1,0 +1,1968 @@
+{
+  "app": "Pocket Student Budget Manager",
+  "version": 1,
+  "transactions": [
+    {
+      "id": "sample-1",
+      "type": "income",
+      "amount": 450,
+      "category": "Scholarship",
+      "date": "2025-01-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-2",
+      "type": "income",
+      "amount": 350,
+      "category": "Family Support",
+      "date": "2025-01-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-3",
+      "type": "income",
+      "amount": 175,
+      "category": "Part-time Job",
+      "date": "2025-01-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-4",
+      "type": "income",
+      "amount": 90,
+      "category": "Other income",
+      "date": "2025-01-22",
+      "description": "Sold Used Textbooks"
+    },
+    {
+      "id": "sample-5",
+      "type": "expense",
+      "amount": 340,
+      "category": "Housing",
+      "date": "2025-01-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-6",
+      "type": "expense",
+      "amount": 145,
+      "category": "Food",
+      "date": "2025-01-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-7",
+      "type": "expense",
+      "amount": 42,
+      "category": "Food",
+      "date": "2025-01-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-8",
+      "type": "expense",
+      "amount": 45,
+      "category": "Transportation",
+      "date": "2025-01-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-9",
+      "type": "expense",
+      "amount": 28,
+      "category": "Education",
+      "date": "2025-01-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-10",
+      "type": "expense",
+      "amount": 35,
+      "category": "Entertainment",
+      "date": "2025-01-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-11",
+      "type": "income",
+      "amount": 450,
+      "category": "Scholarship",
+      "date": "2025-02-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-12",
+      "type": "income",
+      "amount": 350,
+      "category": "Family Support",
+      "date": "2025-02-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-13",
+      "type": "income",
+      "amount": 240,
+      "category": "Part-time Job",
+      "date": "2025-02-15",
+      "description": "Peer Tutoring Sessions"
+    },
+    {
+      "id": "sample-14",
+      "type": "expense",
+      "amount": 340,
+      "category": "Housing",
+      "date": "2025-02-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-15",
+      "type": "expense",
+      "amount": 163,
+      "category": "Food",
+      "date": "2025-02-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-16",
+      "type": "expense",
+      "amount": 51,
+      "category": "Food",
+      "date": "2025-02-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-17",
+      "type": "expense",
+      "amount": 45,
+      "category": "Transportation",
+      "date": "2025-02-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-18",
+      "type": "expense",
+      "amount": 185,
+      "category": "Education",
+      "date": "2025-02-10",
+      "description": "Semester Textbooks & Lab Kit"
+    },
+    {
+      "id": "sample-19",
+      "type": "expense",
+      "amount": 75,
+      "category": "Housing",
+      "date": "2025-02-12",
+      "description": "Dorm Supplies & Bedding"
+    },
+    {
+      "id": "sample-20",
+      "type": "expense",
+      "amount": 50,
+      "category": "Entertainment",
+      "date": "2025-02-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-21",
+      "type": "expense",
+      "amount": 65,
+      "category": "Health",
+      "date": "2025-02-14",
+      "description": "Pharmacy & Vitamins"
+    },
+    {
+      "id": "sample-22",
+      "type": "income",
+      "amount": 450,
+      "category": "Scholarship",
+      "date": "2025-03-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-23",
+      "type": "income",
+      "amount": 350,
+      "category": "Family Support",
+      "date": "2025-03-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-24",
+      "type": "income",
+      "amount": 215,
+      "category": "Part-time Job",
+      "date": "2025-03-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-25",
+      "type": "expense",
+      "amount": 340,
+      "category": "Housing",
+      "date": "2025-03-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-26",
+      "type": "expense",
+      "amount": 181,
+      "category": "Food",
+      "date": "2025-03-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-27",
+      "type": "expense",
+      "amount": 60,
+      "category": "Food",
+      "date": "2025-03-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-28",
+      "type": "expense",
+      "amount": 45,
+      "category": "Transportation",
+      "date": "2025-03-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-29",
+      "type": "expense",
+      "amount": 52,
+      "category": "Education",
+      "date": "2025-03-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-30",
+      "type": "expense",
+      "amount": 65,
+      "category": "Entertainment",
+      "date": "2025-03-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-31",
+      "type": "income",
+      "amount": 450,
+      "category": "Scholarship",
+      "date": "2025-04-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-32",
+      "type": "income",
+      "amount": 350,
+      "category": "Family Support",
+      "date": "2025-04-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-33",
+      "type": "income",
+      "amount": 175,
+      "category": "Part-time Job",
+      "date": "2025-04-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-34",
+      "type": "expense",
+      "amount": 340,
+      "category": "Housing",
+      "date": "2025-04-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-35",
+      "type": "expense",
+      "amount": 199,
+      "category": "Food",
+      "date": "2025-04-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-36",
+      "type": "expense",
+      "amount": 42,
+      "category": "Food",
+      "date": "2025-04-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-37",
+      "type": "expense",
+      "amount": 45,
+      "category": "Transportation",
+      "date": "2025-04-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-38",
+      "type": "expense",
+      "amount": 28,
+      "category": "Education",
+      "date": "2025-04-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-39",
+      "type": "expense",
+      "amount": 80,
+      "category": "Entertainment",
+      "date": "2025-04-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-40",
+      "type": "expense",
+      "amount": 45,
+      "category": "Health",
+      "date": "2025-04-14",
+      "description": "Pharmacy & Vitamins"
+    },
+    {
+      "id": "sample-41",
+      "type": "expense",
+      "amount": 58,
+      "category": "Other expense",
+      "date": "2025-04-24",
+      "description": "Winter Jacket & Backpack Repair"
+    },
+    {
+      "id": "sample-42",
+      "type": "income",
+      "amount": 450,
+      "category": "Scholarship",
+      "date": "2025-05-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-43",
+      "type": "income",
+      "amount": 350,
+      "category": "Family Support",
+      "date": "2025-05-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-44",
+      "type": "income",
+      "amount": 195,
+      "category": "Part-time Job",
+      "date": "2025-05-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-45",
+      "type": "expense",
+      "amount": 340,
+      "category": "Housing",
+      "date": "2025-05-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-46",
+      "type": "expense",
+      "amount": 145,
+      "category": "Food",
+      "date": "2025-05-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-47",
+      "type": "expense",
+      "amount": 51,
+      "category": "Food",
+      "date": "2025-05-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-48",
+      "type": "expense",
+      "amount": 45,
+      "category": "Transportation",
+      "date": "2025-05-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-49",
+      "type": "expense",
+      "amount": 40,
+      "category": "Education",
+      "date": "2025-05-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-50",
+      "type": "expense",
+      "amount": 35,
+      "category": "Entertainment",
+      "date": "2025-05-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-51",
+      "type": "income",
+      "amount": 450,
+      "category": "Scholarship",
+      "date": "2025-06-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-52",
+      "type": "income",
+      "amount": 350,
+      "category": "Family Support",
+      "date": "2025-06-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-53",
+      "type": "income",
+      "amount": 380,
+      "category": "Part-time Job",
+      "date": "2025-06-18",
+      "description": "Summer Campus Library Shift"
+    },
+    {
+      "id": "sample-54",
+      "type": "expense",
+      "amount": 340,
+      "category": "Housing",
+      "date": "2025-06-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-55",
+      "type": "expense",
+      "amount": 163,
+      "category": "Food",
+      "date": "2025-06-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-56",
+      "type": "expense",
+      "amount": 60,
+      "category": "Food",
+      "date": "2025-06-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-57",
+      "type": "expense",
+      "amount": 45,
+      "category": "Transportation",
+      "date": "2025-06-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-58",
+      "type": "expense",
+      "amount": 52,
+      "category": "Education",
+      "date": "2025-06-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-59",
+      "type": "expense",
+      "amount": 50,
+      "category": "Entertainment",
+      "date": "2025-06-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-60",
+      "type": "expense",
+      "amount": 85,
+      "category": "Health",
+      "date": "2025-06-14",
+      "description": "Pharmacy & Vitamins"
+    },
+    {
+      "id": "sample-61",
+      "type": "income",
+      "amount": 450,
+      "category": "Scholarship",
+      "date": "2025-07-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-62",
+      "type": "income",
+      "amount": 350,
+      "category": "Family Support",
+      "date": "2025-07-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-63",
+      "type": "income",
+      "amount": 380,
+      "category": "Part-time Job",
+      "date": "2025-07-18",
+      "description": "Summer Campus Library Shift"
+    },
+    {
+      "id": "sample-64",
+      "type": "expense",
+      "amount": 340,
+      "category": "Housing",
+      "date": "2025-07-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-65",
+      "type": "expense",
+      "amount": 181,
+      "category": "Food",
+      "date": "2025-07-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-66",
+      "type": "expense",
+      "amount": 42,
+      "category": "Food",
+      "date": "2025-07-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-67",
+      "type": "expense",
+      "amount": 45,
+      "category": "Transportation",
+      "date": "2025-07-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-68",
+      "type": "expense",
+      "amount": 28,
+      "category": "Education",
+      "date": "2025-07-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-69",
+      "type": "expense",
+      "amount": 65,
+      "category": "Entertainment",
+      "date": "2025-07-21",
+      "description": "Summer Concert & Cinema"
+    },
+    {
+      "id": "sample-70",
+      "type": "income",
+      "amount": 450,
+      "category": "Scholarship",
+      "date": "2025-08-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-71",
+      "type": "income",
+      "amount": 350,
+      "category": "Family Support",
+      "date": "2025-08-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-72",
+      "type": "income",
+      "amount": 380,
+      "category": "Part-time Job",
+      "date": "2025-08-18",
+      "description": "Summer Campus Library Shift"
+    },
+    {
+      "id": "sample-73",
+      "type": "expense",
+      "amount": 340,
+      "category": "Housing",
+      "date": "2025-08-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-74",
+      "type": "expense",
+      "amount": 199,
+      "category": "Food",
+      "date": "2025-08-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-75",
+      "type": "expense",
+      "amount": 51,
+      "category": "Food",
+      "date": "2025-08-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-76",
+      "type": "expense",
+      "amount": 45,
+      "category": "Transportation",
+      "date": "2025-08-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-77",
+      "type": "expense",
+      "amount": 40,
+      "category": "Education",
+      "date": "2025-08-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-78",
+      "type": "expense",
+      "amount": 80,
+      "category": "Entertainment",
+      "date": "2025-08-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-79",
+      "type": "expense",
+      "amount": 65,
+      "category": "Health",
+      "date": "2025-08-14",
+      "description": "Pharmacy & Vitamins"
+    },
+    {
+      "id": "sample-80",
+      "type": "income",
+      "amount": 450,
+      "category": "Scholarship",
+      "date": "2025-09-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-81",
+      "type": "income",
+      "amount": 350,
+      "category": "Family Support",
+      "date": "2025-09-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-82",
+      "type": "income",
+      "amount": 240,
+      "category": "Part-time Job",
+      "date": "2025-09-15",
+      "description": "Peer Tutoring Sessions"
+    },
+    {
+      "id": "sample-83",
+      "type": "expense",
+      "amount": 340,
+      "category": "Housing",
+      "date": "2025-09-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-84",
+      "type": "expense",
+      "amount": 145,
+      "category": "Food",
+      "date": "2025-09-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-85",
+      "type": "expense",
+      "amount": 60,
+      "category": "Food",
+      "date": "2025-09-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-86",
+      "type": "expense",
+      "amount": 45,
+      "category": "Transportation",
+      "date": "2025-09-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-87",
+      "type": "expense",
+      "amount": 185,
+      "category": "Education",
+      "date": "2025-09-10",
+      "description": "Semester Textbooks & Lab Kit"
+    },
+    {
+      "id": "sample-88",
+      "type": "expense",
+      "amount": 75,
+      "category": "Housing",
+      "date": "2025-09-12",
+      "description": "Dorm Supplies & Bedding"
+    },
+    {
+      "id": "sample-89",
+      "type": "expense",
+      "amount": 35,
+      "category": "Entertainment",
+      "date": "2025-09-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-90",
+      "type": "expense",
+      "amount": 85,
+      "category": "Health",
+      "date": "2025-09-14",
+      "description": "Annual Dental Checkup"
+    },
+    {
+      "id": "sample-91",
+      "type": "income",
+      "amount": 450,
+      "category": "Scholarship",
+      "date": "2025-10-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-92",
+      "type": "income",
+      "amount": 350,
+      "category": "Family Support",
+      "date": "2025-10-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-93",
+      "type": "income",
+      "amount": 175,
+      "category": "Part-time Job",
+      "date": "2025-10-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-94",
+      "type": "income",
+      "amount": 90,
+      "category": "Other income",
+      "date": "2025-10-22",
+      "description": "Sold Used Textbooks"
+    },
+    {
+      "id": "sample-95",
+      "type": "expense",
+      "amount": 340,
+      "category": "Housing",
+      "date": "2025-10-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-96",
+      "type": "expense",
+      "amount": 163,
+      "category": "Food",
+      "date": "2025-10-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-97",
+      "type": "expense",
+      "amount": 42,
+      "category": "Food",
+      "date": "2025-10-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-98",
+      "type": "expense",
+      "amount": 45,
+      "category": "Transportation",
+      "date": "2025-10-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-99",
+      "type": "expense",
+      "amount": 28,
+      "category": "Education",
+      "date": "2025-10-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-100",
+      "type": "expense",
+      "amount": 50,
+      "category": "Entertainment",
+      "date": "2025-10-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-101",
+      "type": "expense",
+      "amount": 45,
+      "category": "Health",
+      "date": "2025-10-14",
+      "description": "Pharmacy & Vitamins"
+    },
+    {
+      "id": "sample-102",
+      "type": "income",
+      "amount": 450,
+      "category": "Scholarship",
+      "date": "2025-11-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-103",
+      "type": "income",
+      "amount": 350,
+      "category": "Family Support",
+      "date": "2025-11-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-104",
+      "type": "income",
+      "amount": 195,
+      "category": "Part-time Job",
+      "date": "2025-11-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-105",
+      "type": "expense",
+      "amount": 340,
+      "category": "Housing",
+      "date": "2025-11-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-106",
+      "type": "expense",
+      "amount": 181,
+      "category": "Food",
+      "date": "2025-11-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-107",
+      "type": "expense",
+      "amount": 51,
+      "category": "Food",
+      "date": "2025-11-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-108",
+      "type": "expense",
+      "amount": 45,
+      "category": "Transportation",
+      "date": "2025-11-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-109",
+      "type": "expense",
+      "amount": 40,
+      "category": "Education",
+      "date": "2025-11-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-110",
+      "type": "expense",
+      "amount": 65,
+      "category": "Entertainment",
+      "date": "2025-11-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-111",
+      "type": "expense",
+      "amount": 58,
+      "category": "Other expense",
+      "date": "2025-11-24",
+      "description": "Winter Jacket & Backpack Repair"
+    },
+    {
+      "id": "sample-112",
+      "type": "income",
+      "amount": 450,
+      "category": "Scholarship",
+      "date": "2025-12-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-113",
+      "type": "income",
+      "amount": 350,
+      "category": "Family Support",
+      "date": "2025-12-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-114",
+      "type": "income",
+      "amount": 215,
+      "category": "Part-time Job",
+      "date": "2025-12-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-115",
+      "type": "expense",
+      "amount": 340,
+      "category": "Housing",
+      "date": "2025-12-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-116",
+      "type": "expense",
+      "amount": 199,
+      "category": "Food",
+      "date": "2025-12-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-117",
+      "type": "expense",
+      "amount": 60,
+      "category": "Food",
+      "date": "2025-12-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-118",
+      "type": "expense",
+      "amount": 45,
+      "category": "Transportation",
+      "date": "2025-12-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-119",
+      "type": "expense",
+      "amount": 52,
+      "category": "Education",
+      "date": "2025-12-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-120",
+      "type": "expense",
+      "amount": 80,
+      "category": "Entertainment",
+      "date": "2025-12-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-121",
+      "type": "expense",
+      "amount": 85,
+      "category": "Health",
+      "date": "2025-12-14",
+      "description": "Pharmacy & Vitamins"
+    },
+    {
+      "id": "sample-122",
+      "type": "income",
+      "amount": 480,
+      "category": "Scholarship",
+      "date": "2026-01-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-123",
+      "type": "income",
+      "amount": 375,
+      "category": "Family Support",
+      "date": "2026-01-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-124",
+      "type": "income",
+      "amount": 175,
+      "category": "Part-time Job",
+      "date": "2026-01-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-125",
+      "type": "income",
+      "amount": 105,
+      "category": "Other income",
+      "date": "2026-01-22",
+      "description": "Sold Used Textbooks"
+    },
+    {
+      "id": "sample-126",
+      "type": "expense",
+      "amount": 360,
+      "category": "Housing",
+      "date": "2026-01-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-127",
+      "type": "expense",
+      "amount": 145,
+      "category": "Food",
+      "date": "2026-01-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-128",
+      "type": "expense",
+      "amount": 42,
+      "category": "Food",
+      "date": "2026-01-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-129",
+      "type": "expense",
+      "amount": 50,
+      "category": "Transportation",
+      "date": "2026-01-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-130",
+      "type": "expense",
+      "amount": 28,
+      "category": "Education",
+      "date": "2026-01-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-131",
+      "type": "expense",
+      "amount": 35,
+      "category": "Entertainment",
+      "date": "2026-01-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-132",
+      "type": "income",
+      "amount": 480,
+      "category": "Scholarship",
+      "date": "2026-02-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-133",
+      "type": "income",
+      "amount": 375,
+      "category": "Family Support",
+      "date": "2026-02-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-134",
+      "type": "income",
+      "amount": 270,
+      "category": "Part-time Job",
+      "date": "2026-02-15",
+      "description": "Peer Tutoring Sessions"
+    },
+    {
+      "id": "sample-135",
+      "type": "expense",
+      "amount": 360,
+      "category": "Housing",
+      "date": "2026-02-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-136",
+      "type": "expense",
+      "amount": 163,
+      "category": "Food",
+      "date": "2026-02-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-137",
+      "type": "expense",
+      "amount": 51,
+      "category": "Food",
+      "date": "2026-02-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-138",
+      "type": "expense",
+      "amount": 50,
+      "category": "Transportation",
+      "date": "2026-02-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-139",
+      "type": "expense",
+      "amount": 210,
+      "category": "Education",
+      "date": "2026-02-10",
+      "description": "Semester Textbooks & Lab Kit"
+    },
+    {
+      "id": "sample-140",
+      "type": "expense",
+      "amount": 75,
+      "category": "Housing",
+      "date": "2026-02-12",
+      "description": "Dorm Supplies & Bedding"
+    },
+    {
+      "id": "sample-141",
+      "type": "expense",
+      "amount": 50,
+      "category": "Entertainment",
+      "date": "2026-02-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-142",
+      "type": "expense",
+      "amount": 65,
+      "category": "Health",
+      "date": "2026-02-14",
+      "description": "Pharmacy & Vitamins"
+    },
+    {
+      "id": "sample-143",
+      "type": "income",
+      "amount": 480,
+      "category": "Scholarship",
+      "date": "2026-03-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-144",
+      "type": "income",
+      "amount": 375,
+      "category": "Family Support",
+      "date": "2026-03-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-145",
+      "type": "income",
+      "amount": 215,
+      "category": "Part-time Job",
+      "date": "2026-03-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-146",
+      "type": "expense",
+      "amount": 360,
+      "category": "Housing",
+      "date": "2026-03-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-147",
+      "type": "expense",
+      "amount": 181,
+      "category": "Food",
+      "date": "2026-03-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-148",
+      "type": "expense",
+      "amount": 60,
+      "category": "Food",
+      "date": "2026-03-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-149",
+      "type": "expense",
+      "amount": 50,
+      "category": "Transportation",
+      "date": "2026-03-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-150",
+      "type": "expense",
+      "amount": 52,
+      "category": "Education",
+      "date": "2026-03-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-151",
+      "type": "expense",
+      "amount": 65,
+      "category": "Entertainment",
+      "date": "2026-03-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-152",
+      "type": "income",
+      "amount": 480,
+      "category": "Scholarship",
+      "date": "2026-04-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-153",
+      "type": "income",
+      "amount": 375,
+      "category": "Family Support",
+      "date": "2026-04-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-154",
+      "type": "income",
+      "amount": 175,
+      "category": "Part-time Job",
+      "date": "2026-04-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-155",
+      "type": "expense",
+      "amount": 360,
+      "category": "Housing",
+      "date": "2026-04-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-156",
+      "type": "expense",
+      "amount": 199,
+      "category": "Food",
+      "date": "2026-04-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-157",
+      "type": "expense",
+      "amount": 42,
+      "category": "Food",
+      "date": "2026-04-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-158",
+      "type": "expense",
+      "amount": 50,
+      "category": "Transportation",
+      "date": "2026-04-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-159",
+      "type": "expense",
+      "amount": 28,
+      "category": "Education",
+      "date": "2026-04-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-160",
+      "type": "expense",
+      "amount": 80,
+      "category": "Entertainment",
+      "date": "2026-04-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-161",
+      "type": "expense",
+      "amount": 45,
+      "category": "Health",
+      "date": "2026-04-14",
+      "description": "Pharmacy & Vitamins"
+    },
+    {
+      "id": "sample-162",
+      "type": "expense",
+      "amount": 68,
+      "category": "Other expense",
+      "date": "2026-04-24",
+      "description": "Winter Jacket & Backpack Repair"
+    },
+    {
+      "id": "sample-163",
+      "type": "income",
+      "amount": 480,
+      "category": "Scholarship",
+      "date": "2026-05-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-164",
+      "type": "income",
+      "amount": 375,
+      "category": "Family Support",
+      "date": "2026-05-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-165",
+      "type": "income",
+      "amount": 195,
+      "category": "Part-time Job",
+      "date": "2026-05-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-166",
+      "type": "expense",
+      "amount": 360,
+      "category": "Housing",
+      "date": "2026-05-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-167",
+      "type": "expense",
+      "amount": 145,
+      "category": "Food",
+      "date": "2026-05-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-168",
+      "type": "expense",
+      "amount": 51,
+      "category": "Food",
+      "date": "2026-05-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-169",
+      "type": "expense",
+      "amount": 50,
+      "category": "Transportation",
+      "date": "2026-05-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-170",
+      "type": "expense",
+      "amount": 40,
+      "category": "Education",
+      "date": "2026-05-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-171",
+      "type": "expense",
+      "amount": 35,
+      "category": "Entertainment",
+      "date": "2026-05-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-172",
+      "type": "income",
+      "amount": 480,
+      "category": "Scholarship",
+      "date": "2026-06-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-173",
+      "type": "income",
+      "amount": 375,
+      "category": "Family Support",
+      "date": "2026-06-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-174",
+      "type": "income",
+      "amount": 420,
+      "category": "Part-time Job",
+      "date": "2026-06-18",
+      "description": "Summer Campus Library Shift"
+    },
+    {
+      "id": "sample-175",
+      "type": "expense",
+      "amount": 360,
+      "category": "Housing",
+      "date": "2026-06-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-176",
+      "type": "expense",
+      "amount": 163,
+      "category": "Food",
+      "date": "2026-06-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-177",
+      "type": "expense",
+      "amount": 60,
+      "category": "Food",
+      "date": "2026-06-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-178",
+      "type": "expense",
+      "amount": 50,
+      "category": "Transportation",
+      "date": "2026-06-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-179",
+      "type": "expense",
+      "amount": 52,
+      "category": "Education",
+      "date": "2026-06-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-180",
+      "type": "expense",
+      "amount": 50,
+      "category": "Entertainment",
+      "date": "2026-06-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-181",
+      "type": "expense",
+      "amount": 85,
+      "category": "Health",
+      "date": "2026-06-14",
+      "description": "Pharmacy & Vitamins"
+    },
+    {
+      "id": "sample-182",
+      "type": "income",
+      "amount": 480,
+      "category": "Scholarship",
+      "date": "2026-07-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-183",
+      "type": "income",
+      "amount": 375,
+      "category": "Family Support",
+      "date": "2026-07-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-184",
+      "type": "income",
+      "amount": 420,
+      "category": "Part-time Job",
+      "date": "2026-07-18",
+      "description": "Summer Campus Library Shift"
+    },
+    {
+      "id": "sample-185",
+      "type": "expense",
+      "amount": 360,
+      "category": "Housing",
+      "date": "2026-07-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-186",
+      "type": "expense",
+      "amount": 181,
+      "category": "Food",
+      "date": "2026-07-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-187",
+      "type": "expense",
+      "amount": 42,
+      "category": "Food",
+      "date": "2026-07-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-188",
+      "type": "expense",
+      "amount": 50,
+      "category": "Transportation",
+      "date": "2026-07-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-189",
+      "type": "expense",
+      "amount": 28,
+      "category": "Education",
+      "date": "2026-07-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-190",
+      "type": "expense",
+      "amount": 65,
+      "category": "Entertainment",
+      "date": "2026-07-21",
+      "description": "Summer Concert & Cinema"
+    },
+    {
+      "id": "sample-191",
+      "type": "income",
+      "amount": 480,
+      "category": "Scholarship",
+      "date": "2026-08-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-192",
+      "type": "income",
+      "amount": 375,
+      "category": "Family Support",
+      "date": "2026-08-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-193",
+      "type": "income",
+      "amount": 420,
+      "category": "Part-time Job",
+      "date": "2026-08-18",
+      "description": "Summer Campus Library Shift"
+    },
+    {
+      "id": "sample-194",
+      "type": "expense",
+      "amount": 360,
+      "category": "Housing",
+      "date": "2026-08-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-195",
+      "type": "expense",
+      "amount": 199,
+      "category": "Food",
+      "date": "2026-08-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-196",
+      "type": "expense",
+      "amount": 51,
+      "category": "Food",
+      "date": "2026-08-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-197",
+      "type": "expense",
+      "amount": 50,
+      "category": "Transportation",
+      "date": "2026-08-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-198",
+      "type": "expense",
+      "amount": 40,
+      "category": "Education",
+      "date": "2026-08-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-199",
+      "type": "expense",
+      "amount": 80,
+      "category": "Entertainment",
+      "date": "2026-08-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-200",
+      "type": "expense",
+      "amount": 65,
+      "category": "Health",
+      "date": "2026-08-14",
+      "description": "Pharmacy & Vitamins"
+    },
+    {
+      "id": "sample-201",
+      "type": "income",
+      "amount": 480,
+      "category": "Scholarship",
+      "date": "2026-09-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-202",
+      "type": "income",
+      "amount": 375,
+      "category": "Family Support",
+      "date": "2026-09-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-203",
+      "type": "income",
+      "amount": 270,
+      "category": "Part-time Job",
+      "date": "2026-09-15",
+      "description": "Peer Tutoring Sessions"
+    },
+    {
+      "id": "sample-204",
+      "type": "expense",
+      "amount": 360,
+      "category": "Housing",
+      "date": "2026-09-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-205",
+      "type": "expense",
+      "amount": 145,
+      "category": "Food",
+      "date": "2026-09-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-206",
+      "type": "expense",
+      "amount": 60,
+      "category": "Food",
+      "date": "2026-09-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-207",
+      "type": "expense",
+      "amount": 50,
+      "category": "Transportation",
+      "date": "2026-09-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-208",
+      "type": "expense",
+      "amount": 210,
+      "category": "Education",
+      "date": "2026-09-10",
+      "description": "Semester Textbooks & Lab Kit"
+    },
+    {
+      "id": "sample-209",
+      "type": "expense",
+      "amount": 75,
+      "category": "Housing",
+      "date": "2026-09-12",
+      "description": "Dorm Supplies & Bedding"
+    },
+    {
+      "id": "sample-210",
+      "type": "expense",
+      "amount": 35,
+      "category": "Entertainment",
+      "date": "2026-09-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-211",
+      "type": "expense",
+      "amount": 85,
+      "category": "Health",
+      "date": "2026-09-14",
+      "description": "Annual Dental Checkup"
+    },
+    {
+      "id": "sample-212",
+      "type": "income",
+      "amount": 480,
+      "category": "Scholarship",
+      "date": "2026-10-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-213",
+      "type": "income",
+      "amount": 375,
+      "category": "Family Support",
+      "date": "2026-10-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-214",
+      "type": "income",
+      "amount": 175,
+      "category": "Part-time Job",
+      "date": "2026-10-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-215",
+      "type": "income",
+      "amount": 105,
+      "category": "Other income",
+      "date": "2026-10-22",
+      "description": "Sold Used Textbooks"
+    },
+    {
+      "id": "sample-216",
+      "type": "expense",
+      "amount": 360,
+      "category": "Housing",
+      "date": "2026-10-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-217",
+      "type": "expense",
+      "amount": 163,
+      "category": "Food",
+      "date": "2026-10-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-218",
+      "type": "expense",
+      "amount": 42,
+      "category": "Food",
+      "date": "2026-10-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-219",
+      "type": "expense",
+      "amount": 50,
+      "category": "Transportation",
+      "date": "2026-10-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-220",
+      "type": "expense",
+      "amount": 28,
+      "category": "Education",
+      "date": "2026-10-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-221",
+      "type": "expense",
+      "amount": 50,
+      "category": "Entertainment",
+      "date": "2026-10-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-222",
+      "type": "expense",
+      "amount": 45,
+      "category": "Health",
+      "date": "2026-10-14",
+      "description": "Pharmacy & Vitamins"
+    },
+    {
+      "id": "sample-223",
+      "type": "income",
+      "amount": 480,
+      "category": "Scholarship",
+      "date": "2026-11-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-224",
+      "type": "income",
+      "amount": 375,
+      "category": "Family Support",
+      "date": "2026-11-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-225",
+      "type": "income",
+      "amount": 195,
+      "category": "Part-time Job",
+      "date": "2026-11-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-226",
+      "type": "expense",
+      "amount": 360,
+      "category": "Housing",
+      "date": "2026-11-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-227",
+      "type": "expense",
+      "amount": 181,
+      "category": "Food",
+      "date": "2026-11-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-228",
+      "type": "expense",
+      "amount": 51,
+      "category": "Food",
+      "date": "2026-11-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-229",
+      "type": "expense",
+      "amount": 50,
+      "category": "Transportation",
+      "date": "2026-11-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-230",
+      "type": "expense",
+      "amount": 40,
+      "category": "Education",
+      "date": "2026-11-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-231",
+      "type": "expense",
+      "amount": 65,
+      "category": "Entertainment",
+      "date": "2026-11-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-232",
+      "type": "expense",
+      "amount": 68,
+      "category": "Other expense",
+      "date": "2026-11-24",
+      "description": "Winter Jacket & Backpack Repair"
+    },
+    {
+      "id": "sample-233",
+      "type": "income",
+      "amount": 480,
+      "category": "Scholarship",
+      "date": "2026-12-01",
+      "description": "University Merit Scholarship"
+    },
+    {
+      "id": "sample-234",
+      "type": "income",
+      "amount": 375,
+      "category": "Family Support",
+      "date": "2026-12-03",
+      "description": "Monthly Family Support"
+    },
+    {
+      "id": "sample-235",
+      "type": "income",
+      "amount": 215,
+      "category": "Part-time Job",
+      "date": "2026-12-15",
+      "description": "Campus Lab Assistant"
+    },
+    {
+      "id": "sample-236",
+      "type": "expense",
+      "amount": 360,
+      "category": "Housing",
+      "date": "2026-12-02",
+      "description": "Student Dormitory & Utilities"
+    },
+    {
+      "id": "sample-237",
+      "type": "expense",
+      "amount": 199,
+      "category": "Food",
+      "date": "2026-12-06",
+      "description": "Weekly Groceries & Meal Prep"
+    },
+    {
+      "id": "sample-238",
+      "type": "expense",
+      "amount": 60,
+      "category": "Food",
+      "date": "2026-12-19",
+      "description": "Campus Cafeteria & Coffee"
+    },
+    {
+      "id": "sample-239",
+      "type": "expense",
+      "amount": 50,
+      "category": "Transportation",
+      "date": "2026-12-05",
+      "description": "Monthly Student Transit Pass"
+    },
+    {
+      "id": "sample-240",
+      "type": "expense",
+      "amount": 52,
+      "category": "Education",
+      "date": "2026-12-11",
+      "description": "Course Notes & Printing"
+    },
+    {
+      "id": "sample-241",
+      "type": "expense",
+      "amount": 80,
+      "category": "Entertainment",
+      "date": "2026-12-21",
+      "description": "Cinema & Weekend Hangout"
+    },
+    {
+      "id": "sample-242",
+      "type": "expense",
+      "amount": 85,
+      "category": "Health",
+      "date": "2026-12-14",
+      "description": "Pharmacy & Vitamins"
+    }
+  ],
+  "budgets": {
+    "2025-01": 880,
+    "2025-02": 880,
+    "2025-03": 880,
+    "2025-04": 880,
+    "2025-05": 880,
+    "2025-06": 880,
+    "2025-07": 880,
+    "2025-08": 880,
+    "2025-09": 780,
+    "2025-10": 880,
+    "2025-11": 880,
+    "2025-12": 880,
+    "2026-01": 920,
+    "2026-02": 920,
+    "2026-03": 920,
+    "2026-04": 920,
+    "2026-05": 920,
+    "2026-06": 920,
+    "2026-07": 920,
+    "2026-08": 920,
+    "2026-09": 780,
+    "2026-10": 920,
+    "2026-11": 920,
+    "2026-12": 920
+  }
+}

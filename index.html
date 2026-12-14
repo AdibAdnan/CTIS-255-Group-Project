@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pocket | Student Budget Manager</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header & Period Selector -->
+    <header class="page-header">
+      <div class="header-copy">
+        <p class="eyebrow" id="page-eyebrow">A LITTLE PLANNING GOES A LONG WAY</p>
+        <h1 class="page-title" id="page-title">Make room for what matters.</h1>
+        <p class="page-subtitle" id="page-subtitle">
+          Every dollar has a job. Stay on top of your student budget.
+        </p>
+      </div>
+
+      <div class="header-controls">
+        <!-- Month Picker (Overview & Transaction History) -->
+        <div class="period-control" id="month-picker-control">
+          <label class="period-label" for="month-trigger-btn">Your month</label>
+          <div class="month-picker-wrap">
+            <button
+              type="button"
+              class="period-trigger"
+              id="month-trigger-btn"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+            >
+              <span id="month-trigger-text">December 2026</span>
+              <svg class="icon-sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <rect x="3" y="4" width="14" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M3 8.5H17M7 2.5V5.5M13 2.5V5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </button>
+
+            <div class="month-popover" id="month-popover" role="dialog" aria-label="Select month and year" hidden>
+              <div class="month-popover-header">
+                <button type="button" class="year-step-btn" id="popover-prev-year" aria-label="Previous year">&#8249;</button>
+                <span class="popover-year-label" id="popover-year-label">2026</span>
+                <button type="button" class="year-step-btn" id="popover-next-year" aria-label="Next year">&#8250;</button>
+              </div>
+              <div class="month-grid" id="popover-month-grid"></div>
+              <div class="month-popover-footer">
+                <button type="button" class="text-link-btn" id="popover-this-month-btn">This month</button>
+                <button type="button" class="text-link-btn" id="popover-close-btn">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Year Selector (Reports) -->
+        <div class="period-control" id="year-picker-control" hidden>
+          <label class="period-label" for="report-year-select">Report year</label>
+          <select class="period-select" id="report-year-select" aria-label="Select report year"></select>
+        </div>
+      </div>
+    </header>
+
+    <!-- Primary Navigation Bar -->
+    <nav class="main-nav" aria-label="Primary navigation">
+      <div class="nav-tabs" role="tablist">
+        <button type="button" class="nav-tab is-active" role="tab" aria-selected="true" data-tab="overview">
+          Overview
+        </button>
+        <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab="history">
+          Transaction History
+        </button>
+        <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab="reports">
+          Reports
+        </button>
+        <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab="import-export">
+          Import &amp; Export
+        </button>
+        <button type="button" class="nav-tab" role="tab" aria-selected="false" data-tab="about">
+          About
+        </button>
+      </div>
+
+      <button type="button" class="btn btn-primary" id="open-add-modal-btn">
+        <span aria-hidden="true">+</span> Add a transaction
+      </button>
+    </nav>
+
+    <!-- Toast Notification Banner -->
+    <div class="toast-region" id="toast-region" aria-live="polite"></div>
+
+    <!-- Main Views -->
+    <main class="main-content">
+      <!-- 1. OVERVIEW TAB -->
+      <section class="tab-view is-active" id="view-overview" role="tabpanel">
+        <!-- Summary KPI Cards -->
+        <div class="kpi-grid">
+          <article class="card kpi-card kpi-card--featured">
+            <div class="kpi-card-inner">
+              <div>
+                <p class="kpi-label">Remaining balance</p>
+                <p class="kpi-value" id="overview-net-balance">$0.00</p>
+                <p class="kpi-hint">Income minus expenses this month</p>
+              </div>
+              <svg class="kpi-motif" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M24 6V42M6 24H42M11.3 11.3L36.7 36.7M36.7 11.3L11.3 36.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="card kpi-card">
+            <p class="kpi-label kpi-label--income">+ Total income</p>
+            <p class="kpi-value" id="overview-total-income">$0.00</p>
+            <p class="kpi-hint" id="overview-income-count">0 income transactions</p>
+          </article>
+
+          <article class="card kpi-card">
+            <p class="kpi-label kpi-label--expense">- Total expenses</p>
+            <p class="kpi-value" id="overview-total-expenses">$0.00</p>
+            <p class="kpi-hint" id="overview-expense-count">0 expense transactions</p>
+          </article>
+        </div>
+
+        <!-- Monthly Budget & Spending Breakdown -->
+        <div class="overview-split">
+          <!-- Monthly Budget Card -->
+          <article class="card panel-card">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">PLAN AHEAD</p>
+                <h2 class="panel-title">Monthly budget</h2>
+              </div>
+              <span class="status-badge status-badge--neutral" id="budget-status-badge">Not set</span>
+            </div>
+
+            <div class="budget-summary-row">
+              <div class="budget-spent">
+                <strong class="budget-spent-amount" id="budget-spent-amount">$0.00</strong>
+                <span class="muted-text">spent this month</span>
+              </div>
+              <p class="budget-remaining-text" id="budget-remaining-text">Set a limit to start planning</p>
+            </div>
+
+            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="budget-progress-track">
+              <div class="progress-fill" id="budget-progress-fill"></div>
+            </div>
+
+            <div class="budget-meta-row">
+              <span class="muted-text" id="budget-percent-text">No budget yet</span>
+              <span class="muted-text" id="budget-limit-display"></span>
+            </div>
+
+            <div class="budget-warning-banner" id="budget-warning-banner" hidden>
+              <svg class="icon-sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M10 3L18 17H2L10 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                <path d="M10 8.5V12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                <circle cx="10" cy="14.5" r="0.8" fill="currentColor"/>
+              </svg>
+              <span id="budget-warning-text">Spending limit exceeded.</span>
+            </div>
+
+            <form class="budget-form" id="budget-form" novalidate>
+              <label class="field-label" for="budget-limit-input">Monthly spending limit ($)</label>
+              <div class="budget-input-group">
+                <input
+                  type="number"
+                  id="budget-limit-input"
+                  class="text-input"
+                  placeholder="e.g. 500.00"
+                  min="0.01"
+                  step="0.01"
+                >
+                <button type="submit" class="btn btn-secondary">Save limit</button>
+                <button type="button" class="btn btn-ghost" id="remove-budget-btn" hidden>Remove</button>
+              </div>
+              <p class="field-error" id="budget-error" hidden></p>
+            </form>
+          </article>
+
+          <!-- Spending Breakdown Column -->
+          <div class="overview-right-col">
+            <article class="card panel-card">
+              <div class="panel-header">
+                <div>
+                  <p class="eyebrow">WHERE IT GOES</p>
+                  <h2 class="panel-title">Spending breakdown</h2>
+                </div>
+              </div>
+
+              <div class="breakdown-list" id="overview-breakdown-list"></div>
+
+              <p class="panel-footnote">Share of total expenses for the selected month.</p>
+            </article>
+
+            <aside class="quote-card">
+              <svg class="quote-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M12 3V21M3 12H21M5.6 5.6L18.4 18.4M18.4 5.6L5.6 18.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+              <p>A budget is a plan for your life.<br>Leave a little room for the good stuff.</p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. TRANSACTION HISTORY TAB -->
+      <section class="tab-view" id="view-history" role="tabpanel" hidden>
+        <article class="card panel-card">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">THE EVERYDAY DETAILS</p>
+              <h2 class="panel-title">Your Transactions</h2>
+            </div>
+            <span class="count-pill" id="history-count-pill">0 of 0 shown</span>
+          </div>
+
+          <!-- Search & Filter Controls -->
+          <div class="history-controls">
+            <div class="search-wrap">
+              <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              <input
+                type="text"
+                id="history-search-input"
+                class="text-input search-input"
+                placeholder="Search by description..."
+                aria-label="Search transactions by description"
+              >
+              <button type="button" class="search-clear-btn" id="history-search-clear" aria-label="Clear search" hidden>&times;</button>
+            </div>
+
+            <div class="filter-grid">
+              <div class="filter-field">
+                <label class="field-label" for="history-type-filter">Type</label>
+                <select id="history-type-filter" class="select-input">
+                  <option value="all">All types</option>
+                  <option value="income">Income</option>
+                  <option value="expense">Expense</option>
+                </select>
+              </div>
+
+              <div class="filter-field">
+                <label class="field-label" for="history-category-filter">Category</label>
+                <select id="history-category-filter" class="select-input">
+                  <option value="all">All categories</option>
+                </select>
+              </div>
+
+              <div class="filter-field">
+                <label class="field-label" for="history-month-filter">Month</label>
+                <select id="history-month-filter" class="select-input"></select>
+              </div>
+
+              <div class="filter-field">
+                <label class="field-label" for="history-sort-select">Sort by</label>
+                <select id="history-sort-select" class="select-input">
+                  <option value="date-desc">Newest first</option>
+                  <option value="date-asc">Oldest first</option>
+                  <option value="amount-desc">Highest amount</option>
+                  <option value="amount-asc">Lowest amount</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Transactions Table -->
+          <div class="table-wrap" id="history-table-wrap">
+            <table class="tx-table">
+              <thead>
+                <tr>
+                  <th>Description / Category</th>
+                  <th>Date</th>
+                  <th class="col-amount">Amount</th>
+                  <th class="col-actions">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="history-table-body"></tbody>
+            </table>
+          </div>
+
+          <!-- Empty State -->
+          <div class="empty-state" id="history-empty-state" hidden>
+            <p class="empty-title">No matching transactions</p>
+            <p class="empty-desc">Try changing your month, filters, or search query, or add a new transaction.</p>
+          </div>
+
+          <p class="panel-footnote">
+            Month filter syncs with your selected month above, or choose &ldquo;All months&rdquo; to browse everything.
+          </p>
+        </article>
+      </section>
+
+      <!-- 3. REPORTS TAB -->
+      <section class="tab-view" id="view-reports" role="tabpanel" hidden>
+        <!-- Annual KPI Cards -->
+        <div class="kpi-grid">
+          <article class="card kpi-card kpi-card--featured">
+            <div class="kpi-card-inner">
+              <div>
+                <p class="kpi-label">Annual net balance</p>
+                <p class="kpi-value" id="reports-net-balance">$0.00</p>
+                <p class="kpi-hint">Annual income minus annual expenses</p>
+              </div>
+              <svg class="kpi-motif" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                <path d="M24 6V42M6 24H42M11.3 11.3L36.7 36.7M36.7 11.3L11.3 36.7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </article>
+
+          <article class="card kpi-card">
+            <p class="kpi-label kpi-label--income">+ Total annual income</p>
+            <p class="kpi-value" id="reports-total-income">$0.00</p>
+            <p class="kpi-hint">All income for the selected year</p>
+          </article>
+
+          <article class="card kpi-card">
+            <p class="kpi-label kpi-label--expense">- Total annual expenses</p>
+            <p class="kpi-value" id="reports-total-expenses">$0.00</p>
+            <p class="kpi-hint">All expenses for the selected year</p>
+          </article>
+        </div>
+
+        <!-- Average & Highest Month -->
+        <div class="reports-highlights-grid">
+          <article class="card highlight-card">
+            <p class="highlight-label">Average monthly expenses</p>
+            <p class="highlight-value" id="reports-avg-expenses">$0.00</p>
+            <p class="kpi-hint">Annual expenses divided by 12 months.</p>
+          </article>
+
+          <article class="card highlight-card">
+            <p class="highlight-label">Highest spending month</p>
+            <p class="highlight-value" id="reports-highest-month">No expenses yet</p>
+            <p class="kpi-hint" id="reports-highest-month-amount">Add expenses to see your busiest month.</p>
+          </article>
+        </div>
+
+        <!-- Charts Row -->
+        <div class="reports-charts-grid">
+          <!-- Monthly Bar Chart -->
+          <article class="card panel-card">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">MONTH BY MONTH</p>
+                <h2 class="panel-title">Monthly income &amp; expenses</h2>
+              </div>
+            </div>
+
+            <div class="chart-legend-inline">
+              <span class="legend-chip"><span class="swatch swatch--income"></span> Income</span>
+              <span class="legend-chip"><span class="swatch swatch--expense"></span> Expenses</span>
+              <span class="chart-scale-note" id="reports-bar-scale">Scale: $0.00 to $0.00</span>
+            </div>
+
+            <div class="bar-chart-container" id="reports-bar-chart"></div>
+            <p class="panel-footnote">Hover over a month or focus with Tab to see income, expenses, and net balance.</p>
+          </article>
+
+          <!-- Annual Donut Chart -->
+          <article class="card panel-card">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">THE BIGGER PICTURE</p>
+                <h2 class="panel-title">Annual expense distribution</h2>
+              </div>
+            </div>
+
+            <div class="donut-layout" id="reports-donut-container"></div>
+            <p class="panel-footnote">Share of annual expenses by category.</p>
+          </article>
+        </div>
+
+        <!-- Monthly Financial Table -->
+        <article class="card panel-card">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">ANNUAL SUMMARY TABLE</p>
+              <h2 class="panel-title">Monthly income, expenses &amp; net balance</h2>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table class="tx-table report-table">
+              <thead>
+                <tr>
+                  <th>Month</th>
+                  <th class="col-amount">Income</th>
+                  <th class="col-amount">Expenses</th>
+                  <th class="col-amount">Net Balance</th>
+                </tr>
+              </thead>
+              <tbody id="reports-monthly-table-body"></tbody>
+              <tfoot id="reports-monthly-table-foot"></tfoot>
+            </table>
+          </div>
+        </article>
+      </section>
+
+      <!-- 4. IMPORT & EXPORT TAB -->
+      <section class="tab-view" id="view-import-export" role="tabpanel" hidden>
+        <div class="import-export-grid">
+          <article class="card panel-card">
+            <p class="eyebrow">KEEP A COPY</p>
+            <h2 class="panel-title">Export your data</h2>
+            <p class="panel-desc">
+              Download every transaction and monthly budget as a JSON backup, across all months and years.
+            </p>
+            <div class="action-row">
+              <button type="button" class="btn btn-primary" id="export-json-btn">
+                Download JSON backup
+              </button>
+            </div>
+            <p class="panel-footnote">Exporting keeps your current data in place.</p>
+          </article>
+
+          <article class="card panel-card">
+            <p class="eyebrow">RESTORE A BACKUP</p>
+            <h2 class="panel-title">Import your data</h2>
+            <p class="panel-desc">
+              Choose a Pocket JSON backup. Review its contents before replacing your current transactions and budgets.
+            </p>
+
+            <p class="file-limit-note">JSON backup file (up to 5 MB)</p>
+            <div class="file-picker-row">
+              <label for="import-file-input" class="btn btn-primary file-trigger-label">Choose file</label>
+              <input type="file" id="import-file-input" accept=".json,application/json" class="sr-only">
+              <span class="file-name-display" id="import-file-name">No file chosen</span>
+            </div>
+
+            <div class="import-feedback" id="import-feedback" hidden></div>
+
+            <div class="import-preview-card" id="import-preview-card" hidden>
+              <p class="import-preview-title">Backup validated &mdash; ready to restore</p>
+              <ul class="import-preview-stats" id="import-preview-stats"></ul>
+              <div class="import-preview-actions">
+                <button type="button" class="btn btn-danger" id="confirm-import-btn">
+                  Replace existing data
+                </button>
+                <button type="button" class="btn btn-secondary" id="cancel-import-btn">
+                  Cancel
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <article class="card panel-card demo-tools-card">
+          <div class="demo-tools-row">
+            <div>
+              <p class="eyebrow">SAMPLE DATASET</p>
+              <h2 class="panel-title">Demonstration data controls</h2>
+              <p class="panel-desc">
+                Pocket comes preloaded with 24 months of realistic student budget data (2025&ndash;2026). You can reset to the built-in sample dataset at any time.
+              </p>
+            </div>
+            <button type="button" class="btn btn-secondary" id="reset-sample-btn">
+              Restore sample data
+            </button>
+          </div>
+        </article>
+      </section>
+
+      <!-- 5. ABOUT TAB -->
+      <section class="tab-view" id="view-about" role="tabpanel" hidden>
+        <article class="card panel-card">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow">THE PEOPLE BEHIND THE PROJECT</p>
+              <h2 class="panel-title">Meet the team</h2>
+            </div>
+          </div>
+
+          <div class="team-grid">
+            <article class="team-card">
+              <div class="team-avatar team-avatar--1" aria-hidden="true">M1</div>
+              <h3 class="team-name">Team Member 1</h3>
+              <p class="team-role">UI &amp; Responsive Design</p>
+              <p class="team-bio">
+                Designed the page layouts, navigation, month/year pickers, and responsive CSS Grid/Flexbox theme.
+              </p>
+            </article>
+
+            <article class="team-card">
+              <div class="team-avatar team-avatar--2" aria-hidden="true">M2</div>
+              <h3 class="team-name">Team Member 2</h3>
+              <p class="team-role">Transactions &amp; Budget Management</p>
+              <p class="team-bio">
+                Implemented adding, editing, and deleting transactions, input validation, search, filtering, sorting, and monthly budget tracking.
+              </p>
+            </article>
+
+            <article class="team-card">
+              <div class="team-avatar team-avatar--3" aria-hidden="true">M3</div>
+              <h3 class="team-name">Team Member 3</h3>
+              <p class="team-role">Reports &amp; Data Persistence</p>
+              <p class="team-bio">
+                Developed annual charts, monthly breakdown tables, localStorage persistence, JSON export, and validated backup imports.
+              </p>
+            </article>
+          </div>
+
+          <p class="panel-footnote">
+            CTIS 255 Frontend Web Technologies &mdash; Term Project: Student Budget Manager (HTML, CSS &amp; Vanilla JavaScript).
+          </p>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <!-- ADD / EDIT TRANSACTION MODAL -->
+  <div class="modal-backdrop" id="transaction-modal" role="dialog" aria-modal="true" aria-labelledby="tx-modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow">EVERY LITTLE BIT COUNTS</p>
+          <h2 class="modal-title" id="tx-modal-title">Add a transaction</h2>
+        </div>
+        <button type="button" class="modal-close-btn" id="tx-modal-close" aria-label="Close modal">&times;</button>
+      </div>
+
+      <form id="transaction-form" novalidate>
+        <div class="type-toggle" role="group" aria-label="Transaction type">
+          <button type="button" class="type-toggle-btn is-active" data-type="expense" id="type-btn-expense">
+            &minus; Expense
+          </button>
+          <button type="button" class="type-toggle-btn" data-type="income" id="type-btn-income">
+            + Income
+          </button>
+        </div>
+
+        <div class="form-group">
+          <label class="field-label" for="tx-amount">Amount ($)</label>
+          <input
+            type="number"
+            id="tx-amount"
+            class="text-input text-input--lg"
+            placeholder="0.00"
+            min="0.01"
+            step="0.01"
+            required
+          >
+          <p class="field-error" id="tx-amount-error" hidden></p>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label class="field-label" for="tx-category">Category</label>
+            <select id="tx-category" class="select-input" required></select>
+            <p class="field-error" id="tx-category-error" hidden></p>
+          </div>
+
+          <div class="form-group">
+            <label class="field-label" for="tx-date">Date</label>
+            <input type="date" id="tx-date" class="text-input" required>
+            <p class="field-error" id="tx-date-error" hidden></p>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="field-label" for="tx-description">Description</label>
+          <input
+            type="text"
+            id="tx-description"
+            class="text-input"
+            placeholder="What was it for?"
+            maxlength="120"
+            required
+          >
+          <p class="field-error" id="tx-description-error" hidden></p>
+        </div>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary btn-block" id="tx-submit-btn">Add transaction</button>
+          <button type="button" class="text-link-btn" id="tx-cancel-btn">Cancel</button>
+        </div>
+
+        <p class="modal-tagline">Small entries. Better money habits.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- CONFIRMATION MODAL -->
+  <div class="modal-backdrop" id="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title" hidden>
+    <div class="modal-card modal-card--compact">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow" id="confirm-modal-eyebrow">PLEASE CONFIRM</p>
+          <h2 class="modal-title" id="confirm-modal-title">Are you sure?</h2>
+        </div>
+        <button type="button" class="modal-close-btn" id="confirm-modal-close" aria-label="Close confirmation">&times;</button>
+      </div>
+      <p class="confirm-message" id="confirm-modal-message"></p>
+      <div class="confirm-actions">
+        <button type="button" class="btn btn-secondary" id="confirm-cancel-btn">Cancel</button>
+        <button type="button" class="btn btn-danger" id="confirm-accept-btn">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
