@@ -35,7 +35,7 @@ CTIS255_Project/
 │   ├── storage.js              # localStorage persistence, JSON export download, FileReader import validation
 │   ├── charts.js               # Pure DOM & inline SVG visualizations (progress bars, bar chart, donut chart)
 │   └── app.js                  # Application state, DOM caching, rendering pipeline, and event bindings
-├── sample-data.json            # Pre-exported 24-month sample JSON backup (2025–2026)
+├── sample-data.json            # Pre-exported 23-month sample JSON backup (Jan 2025 – Nov 2026)
 ├── CTIS 255_Project_26.pdf     # Course project specification document
 ├── CTIS255-Project-Demo.mp4    # Project demonstration video
 └── README.md                   # Codebase documentation
@@ -221,4 +221,4 @@ Exported JSON files (and `sample-data.json`) follow this structure:
 
 ## Built-in Sample Dataset
 
-Both `PocketData.createSampleData()` and `sample-data.json` provide 24 months of student financial activity across **2025** and **2026**, including recurring scholarships, family support, seasonal part-time shifts, dormitory housing, groceries, semester textbook peaks (February & September), entertainment, health expenses, and a deliberate budget overage in **September 2026** (`$780` limit) to demonstrate the over-budget warning state.
+Both `PocketData.createSampleData()` and `sample-data.json` provide 23 months of student financial activity across **2025** and **2026** (January 2025 through November 2026; December 2026 is intentionally left unpopulated), including recurring scholarships, family support, seasonal part-time shifts, dormitory housing, groceries, semester textbook peaks (February & September), entertainment, health expenses, and a deliberate budget overage in **September 2026** (`$780` limit) to demonstrate the over-budget warning state.

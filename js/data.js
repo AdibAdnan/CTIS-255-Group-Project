@@ -428,7 +428,8 @@ function getAvailableMonthKeys(transactions, activeMonthKey) {
 }
 
 /**
- * Generates realistic student budget data covering every month of 2025 and 2026 (24 months).
+ * Generates realistic student budget data covering every month of 2025 and 2026,
+ * except December 2026, which is intentionally left unpopulated (23 months).
  */
 function createSampleData() {
   let transactions = [];
@@ -451,6 +452,9 @@ function createSampleData() {
     let yearOffset = year === 2026 ? 1 : 0;
 
     for (let m = 0; m < 12; m++) {
+      // Do not populate data for December 2026
+      if (year === 2026 && m === 11) continue;
+
       let ym = buildMonthKey(year, m);
       let monthNum = m + 1;
 

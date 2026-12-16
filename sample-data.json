@@ -1857,86 +1857,6 @@
       "category": "Other expense",
       "date": "2026-11-24",
       "description": "Winter Jacket & Backpack Repair"
-    },
-    {
-      "id": "sample-233",
-      "type": "income",
-      "amount": 480,
-      "category": "Scholarship",
-      "date": "2026-12-01",
-      "description": "University Merit Scholarship"
-    },
-    {
-      "id": "sample-234",
-      "type": "income",
-      "amount": 375,
-      "category": "Family Support",
-      "date": "2026-12-03",
-      "description": "Monthly Family Support"
-    },
-    {
-      "id": "sample-235",
-      "type": "income",
-      "amount": 215,
-      "category": "Part-time Job",
-      "date": "2026-12-15",
-      "description": "Campus Lab Assistant"
-    },
-    {
-      "id": "sample-236",
-      "type": "expense",
-      "amount": 360,
-      "category": "Housing",
-      "date": "2026-12-02",
-      "description": "Student Dormitory & Utilities"
-    },
-    {
-      "id": "sample-237",
-      "type": "expense",
-      "amount": 199,
-      "category": "Food",
-      "date": "2026-12-06",
-      "description": "Weekly Groceries & Meal Prep"
-    },
-    {
-      "id": "sample-238",
-      "type": "expense",
-      "amount": 60,
-      "category": "Food",
-      "date": "2026-12-19",
-      "description": "Campus Cafeteria & Coffee"
-    },
-    {
-      "id": "sample-239",
-      "type": "expense",
-      "amount": 50,
-      "category": "Transportation",
-      "date": "2026-12-05",
-      "description": "Monthly Student Transit Pass"
-    },
-    {
-      "id": "sample-240",
-      "type": "expense",
-      "amount": 52,
-      "category": "Education",
-      "date": "2026-12-11",
-      "description": "Course Notes & Printing"
-    },
-    {
-      "id": "sample-241",
-      "type": "expense",
-      "amount": 80,
-      "category": "Entertainment",
-      "date": "2026-12-21",
-      "description": "Cinema & Weekend Hangout"
-    },
-    {
-      "id": "sample-242",
-      "type": "expense",
-      "amount": 85,
-      "category": "Health",
-      "date": "2026-12-14",
-      "description": "Pharmacy & Vitamins"
     }
   ],
   "budgets": {
@@ -1962,7 +1882,6 @@
     "2026-08": 920,
     "2026-09": 780,
     "2026-10": 920,
-    "2026-11": 920,
-    "2026-12": 920
+    "2026-11": 920
   }
 }
