@@ -22,12 +22,34 @@
         <!-- Month Picker (Overview & Transaction History) -->
         <div class="period-control" id="month-picker-control">
           <label class="period-label" for="month-trigger-btn">Your month</label>
-          <input
-            type="month"
-            id="month-picker-input"
-            class="period-select"
-            aria-label="Select month and year"
-          />
+          <div class="month-picker-wrap">
+            <button
+              type="button"
+              class="period-trigger"
+              id="month-trigger-btn"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+            >
+              <span id="month-trigger-text">December 2026</span>
+              <svg class="icon-sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <rect x="3" y="4" width="14" height="13" rx="2" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M3 8.5H17M7 2.5V5.5M13 2.5V5.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </button>
+
+            <div class="month-popover" id="month-popover" role="dialog" aria-label="Select month and year" hidden>
+              <div class="month-popover-header">
+                <button type="button" class="year-step-btn" id="popover-prev-year" aria-label="Previous year">&#8249;</button>
+                <span class="popover-year-label" id="popover-year-label">2026</span>
+                <button type="button" class="year-step-btn" id="popover-next-year" aria-label="Next year">&#8250;</button>
+              </div>
+              <div class="month-grid" id="popover-month-grid"></div>
+              <div class="month-popover-footer">
+                <button type="button" class="text-link-btn" id="popover-this-month-btn">This month</button>
+                <button type="button" class="text-link-btn" id="popover-close-btn">Close</button>
+              </div>
+            </div>
+          </div>
         </div>
 
         <!-- Year Selector (Reports) -->

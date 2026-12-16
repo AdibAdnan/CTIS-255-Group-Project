@@ -65,7 +65,15 @@ function cacheDom() {
 
   dom.monthPickerControl = document.getElementById("month-picker-control");
   dom.yearPickerControl = document.getElementById("year-picker-control");
-  dom.monthPickerInput = document.getElementById("month-picker-input");
+  dom.monthTriggerBtn = document.getElementById("month-trigger-btn");
+  dom.monthTriggerText = document.getElementById("month-trigger-text");
+  dom.monthPopover = document.getElementById("month-popover");
+  dom.popoverPrevYear = document.getElementById("popover-prev-year");
+  dom.popoverNextYear = document.getElementById("popover-next-year");
+  dom.popoverYearLabel = document.getElementById("popover-year-label");
+  dom.popoverMonthGrid = document.getElementById("popover-month-grid");
+  dom.popoverThisMonthBtn = document.getElementById("popover-this-month-btn");
+  dom.popoverCloseBtn = document.getElementById("popover-close-btn");
   dom.reportYearSelect = document.getElementById("report-year-select");
 
   dom.navTabs = Array.from(document.querySelectorAll(".nav-tab"));
@@ -224,10 +232,14 @@ function switchTab(tabName) {
   let showYear = tabName === "reports";
   dom.monthPickerControl.hidden = !showMonth;
   dom.yearPickerControl.hidden = !showYear;
+  if (!showMonth) {
+    closeMonthPopover();
+  }
 }
 
 function renderPeriodSelectors() {
-  dom.monthPickerInput.value = state.selectedMonth;
+  dom.monthTriggerText.textContent = Data.formatMonthLabel(state.selectedMonth);
+  renderMonthPopoverGrid();
 
   // Sync History Month Dropdown options
   let availableMonths = Data.getAvailableMonthKeys(state.data.transactions, state.selectedMonth);
@@ -275,6 +287,40 @@ function renderPeriodSelectors() {
     dom.reportYearSelect.appendChild(opt);
   });
   dom.reportYearSelect.value = String(state.selectedYear);
+}
+
+function renderMonthPopoverGrid() {
+  dom.popoverYearLabel.textContent = String(state.popoverYear);
+  dom.popoverMonthGrid.replaceChildren();
+
+  let parsedSelected = Data.parseMonthKey(state.selectedMonth);
+
+  Data.SHORT_MONTH_NAMES.forEach(function (shortName, idx) {
+    let btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "month-cell-btn";
+    if (parsedSelected.year === state.popoverYear && parsedSelected.monthIndex === idx) {
+      btn.classList.add("is-selected");
+    }
+    btn.textContent = shortName;
+    btn.addEventListener("click", function () {
+      selectMonth(Data.buildMonthKey(state.popoverYear, idx));
+      closeMonthPopover();
+    });
+    dom.popoverMonthGrid.appendChild(btn);
+  });
+}
+
+function openMonthPopover() {
+  state.popoverYear = Data.parseMonthKey(state.selectedMonth).year;
+  renderMonthPopoverGrid();
+  dom.monthPopover.hidden = false;
+  dom.monthTriggerBtn.setAttribute("aria-expanded", "true");
+}
+
+function closeMonthPopover() {
+  dom.monthPopover.hidden = true;
+  dom.monthTriggerBtn.setAttribute("aria-expanded", "false");
 }
 
 function selectMonth(monthKey) {
@@ -842,12 +888,36 @@ function bindEvents() {
     });
   });
 
-  // Native Month Picker
-  dom.monthPickerInput.addEventListener("change", function () {
-    if (dom.monthPickerInput.value) {
-      selectMonth(dom.monthPickerInput.value);
+  // Month Popover
+  dom.monthTriggerBtn.addEventListener("click", function () {
+    if (dom.monthPopover.hidden) {
+      openMonthPopover();
     } else {
-      dom.monthPickerInput.value = state.selectedMonth;
+      closeMonthPopover();
+    }
+  });
+
+  dom.popoverPrevYear.addEventListener("click", function () {
+    state.popoverYear -= 1;
+    renderMonthPopoverGrid();
+  });
+
+  dom.popoverNextYear.addEventListener("click", function () {
+    state.popoverYear += 1;
+    renderMonthPopoverGrid();
+  });
+
+  dom.popoverThisMonthBtn.addEventListener("click", function () {
+    let today = new Date();
+    selectMonth(Data.buildMonthKey(today.getFullYear(), today.getMonth()));
+    closeMonthPopover();
+  });
+
+  dom.popoverCloseBtn.addEventListener("click", closeMonthPopover);
+
+  document.addEventListener("click", function (event) {
+    if (!dom.monthPopover.hidden && !dom.monthPickerControl.contains(event.target)) {
+      closeMonthPopover();
     }
   });
 
@@ -954,6 +1024,7 @@ function bindEvents() {
     if (event.key !== "Escape") return;
     if (!dom.confirmModal.hidden) closeConfirmModal();
     else if (!dom.txModal.hidden) closeTransactionModal();
+    else if (!dom.monthPopover.hidden) closeMonthPopover();
   });
 
   // Import & Export
